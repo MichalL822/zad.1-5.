@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Script-Type" content="text/javascript">
+  <title>Laskowski 3k1</title>
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif; padding:20px; line-height:1.6}
+    strong{display:block; margin-top:14px}
+    .answer{margin:6px 0 12px 0; color:black}
+    pre.code{background:#f4f4f4;padding:10px;border-radius:6px;overflow:auto}
+  </style>
+  <script type="text/javascript">
+    function onclickHandler() {
+      alert('Akapit został kliknięty!');
+    }
+  </script>
+</head>
+<body>
+  <h1>Zadanie 4 — Laskowski</h1>
+
+  <strong><b>1) kiedy powstał JavaScript (podaj datę).</b></strong>
+  <div class="answer">Ten wszechobecny dziś język skryptowy został stworzony w 1995 roku, na mocy porozumienia z firmą Sun Microsystems…</div>
+
+  <strong><b>2) dlaczego jest to język skryptowy</b></strong>
+  <div class="answer">JavaScript jest przede wszystkim językiem skryptowym – to znaczy interpretowanym. Nie musi zostać skompilowany do kodu maszynowego, aby można było zobaczyć efekty jego działania.</div>
+
+  <strong><b>3) gdzie jest wykonywany JS (klient lub serwer)</b></strong>
+  <div class="answer">Wystarczy nam do tego przeglądarka internetowa, która ten język obsługuje.</div>
+
+  <strong><b>4) dlaczego jest JS to bezpieczne narzędzie</b></strong>
+  <div class="answer">Ze względów bezpieczeństwa JavaScript ma znacznie ograniczone uprawnienia dostępu do zasobów komputera, przy użyciu którego przeglądana jest dana strona.</div>
+
+  <strong><b>5) czy jest to język obiektowy , jeśli tak to dlaczego.</b></strong>
+  <div class="answer">Javascript jest językiem programowania obiektowego ponieważ wykorzystuje definicje obiektów, metod, zdarzeń, które mogą być zastosowane do opisu właściwości obiektów.</div>
+
+  <strong><b>6) wymień zalety JS:</b></strong>
+  <div class="answer"><b>Zaleta1</b> Największą zaletą JavaScriptu jest niewątpliwie jego prostota.</div>
+  <div class="answer"><b>Zaleta2</b> Ponieważ jest to obecnie najbardziej rozpowszechniony język skryptowy, w Internecie można znaleźć miliony praktycznych przykładów.</div>
+  <div class="answer"><b>Zaleta3</b> O olbrzymiej popularności języka zadecydowały z pewnością jego uniwersalność oraz fakt, iż pozwala on na odciążenie serwerów i ograniczenie ilości zbędnych danych przesyłanych pomiędzy nimi a przeglądarką klienta.</div>
+
+  <strong><b>7) Framework to:</b></strong>
+  <div class="answer">Z pomocą frameworków (rodzaj programu do tworzenia innych programów w JS) zostały stworzone znane na całym świecie aplikacje.</div>
+
+  <strong><b>8) Do aplikacji mobilnych można użyć Framework</b></strong>
+  <div class="answer">Bardzo popularnym frameworkiem do tworzenia aplikacji jest React Native. Z jego pomocą możemy budować aplikacje mobilne na różne systemy operacyjne (cross-platform apps).</div>
+
+  <strong><b>9) Aplikacje responsywne to:</b></strong>
+  <div class="answer">Responsywność JavaScript udostępnia metody, których można użyć w aplikacji, aby uzyskać bieżący rozmiar ekranu i wykorzystać wynik do wykonania działań w oparciu o ten rozmiar.</div>
+
+  <strong><b>10) Przepisz linię kodu pod nimi wytłumaczenie jak działa ten fragment kodu</b></strong>
+  <pre class="code"><input type="button" name="przycisk" value="Nowa Strona" onclick="WinOpen(' ')"></pre>
+  <div class="answer">Tworzy przycisk, który po kliknięciu uruchamia funkcję otwierającą nowe okno/stronę.</div>
+
+  <strong><b>11) Przepisz linię kodu pod nimi wytłumaczenie jak działa ten fragment kodu</b></strong>
+  <pre class="code">window.open("obraz.html","okienko","toolbar=no,directories=no,menubar=no,height=280,width=160,top=200,left=200");</pre>
+  <div class="answer">Otwiera nowe okno przeglądarki z plikiem obraz.html o podanych ustawieniach.</div>
+
+  <strong>Wyjaśnienie opcji:</strong>
+  <div class="answer"><b>toolbar=no – </b>ukrywa pasek narzędzi</div>
+  <div class="answer"><b>directories=no – </b>ukrywa przyciski katalogów</div>
+  <div class="answer"><b>menubar=no – </b>ukrywa menu</div>
+  <div class="answer"><b>height=280 – </b>ustawia wysokość okna</div>
+  <div class="answer"><b>width=160 – </b>ustawia szerokość okna</div>
+  <div class="answer"><b>top=200 – </b>ustawia pozycję okna od góry</div>
+  <div class="answer"><b>left=200 – </b>ustawia pozycję okna od lewej strony</div>
+
+  <strong><b>12) Opisz następującą instrukcję window.close() </b></strong>
+  <div class="answer">Instrukcja window.close() zamyka okno przeglądarki otwarte przez JavaScript.</div>
+
+  <strong>gdy chcesz wyświetlić instrukcję, która nie powinna się wykonywać a tylko wyświetlać masz:</strong>
+  <div class="answer">pierwsza możliwość: znak < możesz wyświetlić jako &lsaquo; <br> znak > możesz wyświetlić jako &rsaquo;</div>
+  <div class="answer">druga możliwość: </div>
+
+  <strong>Przykład (kod wyświetlony jako tekst, nie wykonywany):</strong>
+  <pre class="code">&lsaquo;!DOCTYPE html&rsaquo;
+&lsaquo;html lang="pl"&rsaquo;
+ &lsaquo;head&rsaquo;
+ &lsaquo;meta http-equiv="Content-Type" content="text/html; charset=utf-8"&rsaquo;
+ &lsaquo;meta http-equiv="Content-Script-Type" content="text/javascript"&rsaquo;
+ &lsaquo;title&rsaquo;Moja strona WWW&lsaquo;/title&rsaquo;
+ &lsaquo;script type="text/javascript"&rsaquo;
+ function onclickHandler()
+ {
+ alert('Akapit został kliknięty!');
+ }
+ &lsaquo;/script&rsaquo;
+ &lsaquo;/head&rsaquo;
+ &lsaquo;body&rsaquo;
+ &lsaquo;p onclick="onclickHandler();"&rsaquo;Kliknij ten akapit,
+ a pojawi się okno dialogowe.&lsaquo;/p&rsaquo;
+ &lsaquo;/body&rsaquo;
+&lsaquo;/html&rsaquo;</pre>
+
+</body>
+</html>
